@@ -17,6 +17,54 @@
     <style>
         body {
             font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+        }
+
+        #site-content {
+            pointer-events: none;
+            user-select: none;
+        }
+
+        .suspension-gate {
+            position: fixed;
+            inset: 0;
+            z-index: 2000;
+            display: grid;
+            place-items: center;
+            padding: 24px;
+            background: rgba(8, 24, 21, .78);
+            backdrop-filter: blur(7px);
+            -webkit-backdrop-filter: blur(7px);
+        }
+
+        .suspension-message {
+            width: min(100%, 480px);
+            padding: 42px 32px;
+            border: 1px solid rgba(255, 255, 255, .7);
+            border-radius: 22px;
+            background: #fff;
+            box-shadow: 0 24px 80px rgba(0, 0, 0, .28);
+            text-align: center;
+        }
+
+        .suspension-icon {
+            display: grid;
+            width: 64px;
+            height: 64px;
+            place-items: center;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            color: #8a641c;
+            background: #fbf3df;
+            font-size: 1.65rem;
+        }
+
+        .suspension-message h1 {
+            margin: 0;
+            color: #173c34;
+            font-size: clamp(1.25rem, 4vw, 1.65rem);
+            font-weight: 700;
+            line-height: 1.4;
         }
 
         .hero {
@@ -92,6 +140,7 @@
 
 <body>
 
+    <div id="site-content" inert aria-hidden="true">
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
         <div class="container">
@@ -259,6 +308,16 @@
             <a href="student/login.php" class="text-white">Student Login</a>
         </p>
     </footer>
+    </div>
+
+    <div class="suspension-gate" role="dialog" aria-modal="true" aria-labelledby="suspension-title">
+        <div class="suspension-message" tabindex="-1" autofocus>
+            <div class="suspension-icon" aria-hidden="true">
+                <i class="bi bi-lock-fill"></i>
+            </div>
+            <h1 id="suspension-title">Website is suspended untill next activation</h1>
+        </div>
+    </div>
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>

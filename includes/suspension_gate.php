@@ -1,3 +1,9 @@
+<?php
+$siteSuspended = true;
+if (!$siteSuspended) {
+    return;
+}
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>

@@ -1,4 +1,5 @@
 <?php
+include __DIR__ . '/../includes/suspension_gate.php';
 session_start();
 include 'includes/database.php';
 include 'includes/functions.php';

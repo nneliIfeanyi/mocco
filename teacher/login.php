@@ -1,4 +1,5 @@
 <?php
+include __DIR__ . '/../includes/suspension_gate.php';
 error_reporting(0);
 session_start();
 if($_SESSION['teacher']){

@@ -15,6 +15,7 @@ if(isset($_SESSION['student'])){
 
 </head>
 <body class="hold-transition sidebar-mini layout-fixed">
+<?php include __DIR__ . '/../includes/suspension_gate.php'; ?>
 <div class="wrapper">
 
     <!-- Navbar -->
@@ -100,6 +101,7 @@ if(isset($_SESSION['student'])){
 
     </head>
     <body>
+    <?php include __DIR__ . '/../includes/suspension_gate.php'; ?>
     <div class="container" style="margin-top: 20%;">
         <div class="row">
             <div class="col-lg-12 col-md-12">
